@@ -1,7 +1,8 @@
-Zadania wpisujcie/przydzielajcie sobie na tej [stronie](https://kanbanflow.com).
-Adres serwera: 54.93.46.73
+### Zadania wpisujcie/przydzielajcie sobie na tej [stronie](https://kanbanflow.com).
 
-Wykorzystywane technologie:
+### Adres serwera: 54.93.46.73
+
+### Wykorzystywane technologie:
 * PHP 7
 * MySQL
 * JavaScript, css/less, html5
@@ -11,7 +12,7 @@ Frameworki z których będziemy korzystać:
 * [editableGrid](http://www.editablegrid.net/en/) 
 * Angular.js ??? 
 
-Porządek w plikach:
+### Porządek w plikach:
 Gdzie wrzucać pliki JS? -> do folderu **frontend/js**
 Gdzie wrzucać pliki PHP? -> do folderu **backend**
 Gdzie wrzucać frameworki/pluginy? -> 
