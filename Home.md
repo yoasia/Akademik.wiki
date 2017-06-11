@@ -1,6 +1,6 @@
 ### Zadania wpisujcie/przydzielajcie sobie na tej [stronie](https://kanbanflow.com).
 
-### Adres serwera: [54.93.46.73](54.93.46.73)
+### [Serwer](http://54.93.46.73)
 ***
 ### Wykorzystywane technologie:
 * PHP 7
