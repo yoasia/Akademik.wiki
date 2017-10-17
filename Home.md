@@ -19,7 +19,7 @@ Frameworki z których będziemy korzystać:
 
 frameworki/pluginy? -> 
 * jeżeli jest to ******framework backendu****** (pliki php) -> do folderu **backend/frameworks**
-* jeżeli jest to ******framework frontendu****** (pliki js, html, css, obrazki, itp.) -> do folderu **backend/frameworks**
+* jeżeli jest to ******framework frontendu****** (pliki js, html, css, obrazki, itp.) -> do folderu **frontend/frameworks**
 * jeżeli jest to ******framework backendu+frontendu****** (php, js, html, css, itp.) -> do folderu **frameworks**
 
 ******pojedyncze obrazki****** do folderu **frontend/img**
