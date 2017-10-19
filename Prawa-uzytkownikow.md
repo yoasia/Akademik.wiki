@@ -1,9 +1,9 @@
 ## 4 rodzaje kont:
--student
--rada mieszkancow
--pracownik portierni
--kierownik
--administrator
+* student
+* rada mieszkancow
+* pracownik portierni
+* kierownik
+* administrator
 
 
 # Student ma dostep do:
