@@ -1,16 +1,16 @@
-Evgen:
+### Evgen:
 	- konfiguracja node'a na wersje 8
 	- usunac name i surname z users w db
 	- dodac w db do users nr indeksu
 	- zrobic nowa tabele defects (id defect, id user, title, descripiton, is done)
 	
-Asia:
+### Asia:
 	- przerzucenie logowania na angulara
 
-Wladislaw:
+### Wladislaw:
 	- wykonanie html i css do rejestracji uzytkownika
 
-Karol:
+### Karol:
 	- Poprawić skrypt rejestracji- user_type przyjmuje wartość int, a nie string
 		- skrypt ma zwrocic uzytkownika w jsonie
 	- Skonfigurować skrypt zwracający notyfikacje w jsonie - json ma mieć wcześniej ustaloną strukturę
