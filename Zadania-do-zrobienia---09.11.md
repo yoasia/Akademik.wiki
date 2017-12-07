@@ -11,11 +11,13 @@
 	- wykonanie html i css do rejestracji uzytkownika
 
 ### Karol:
-	- Poprawić skrypt rejestracji- user_type przyjmuje wartość int, a nie string
+	- Poprawić skrypt rejestracji- user_type przyjmuje wartość int, a nie string [zrobione, nietestowane]
 		- skrypt ma zwrocic uzytkownika w jsonie
+        - po poprawnym zalogowaniu zwrocic plik html [<Asia> zrobione, nietestowane]
+	- skrypt ktory sprawdza czy uzytkownik jest zalogowany [<Asia> zrobione, nietestowane]
+
 	- Skonfigurować skrypt zwracający notyfikacje w jsonie - json ma mieć wcześniej ustaloną strukturę
-	- po poprawnym zalogowaniu zwrocic plik html
-	- skrypt ktory sprawdza czy uzytkownik jest zalogowany
+        - Zglaszanie usterki
 
 	
 Notes:
