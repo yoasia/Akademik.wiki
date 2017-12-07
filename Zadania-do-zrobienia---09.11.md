@@ -17,7 +17,8 @@
 	- skrypt ktory sprawdza czy uzytkownik jest zalogowany [<Asia> zrobione, nietestowane]
 
 	- Skonfigurować skrypt zwracający notyfikacje w jsonie - json ma mieć wcześniej ustaloną strukturę
-        - Zglaszanie usterki
+        - Zglaszanie usterki (Zglaszanie, Edytowanie i Usuwanie)
+        - Notyfikacje (Zglaszanie, Edytowanie i Usuwanie)
 
 	
 Notes:
