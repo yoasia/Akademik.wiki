@@ -9,3 +9,23 @@
 
 ### wyświetlenie informacji o tabeli:
 `describe <nazwa_tabeli>;`
+
+
+### instalacja bazy na kompie
+
+1. Na serwerze: 
+sudo mysqldump project_1 > dump.sql
+
+2. Na swoim komputerze (na linuxie):
+scp asia@<twoje ip>:dump.sql ./
+
+Jeśli nie masz zainstalowanego mysql-server:
+sudo apt-get install mysql-server -y
+
+Otwórz MYSQL:
+sudo mysql -u root -p
+
+
+
+
+
