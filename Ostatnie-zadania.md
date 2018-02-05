@@ -8,3 +8,4 @@
 Karol:
 * dodać "floor" do odpowiedzi skryptu login.php
 * stworzyć skrypt 'dorm_info.php' zwracający listę pięter w akademiku
+* (na później) zwracanie notyfikacji tylko z akademika użytkownika
