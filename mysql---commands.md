@@ -22,8 +22,9 @@
 **Jeśli nie masz zainstalowanego mysql-server:**
 `sudo apt-get install mysql-server -y`
 
-Otwórz MYSQL:
-`sudo mysql -u root -p`
+Następnie:
+`sudo mysql -u root -p project1 < dump.sql`
+
 
 
 
