@@ -17,7 +17,7 @@
 `sudo mysqldump project_1 > dump.sql`
 
 ### 2. Na swoim komputerze (na linuxie):
-`scp asia@<twoje ip>:dump.sql ./`
+`scp asia@54.93.46.73:dump.sql ./`
 
 **Jeśli nie masz zainstalowanego mysql-server:**
 `sudo apt-get install mysql-server -y`
